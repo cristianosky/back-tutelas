@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .section {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>ACCIÓN DE TUTELA</h1>
+
+<p>
+  Yo, en ejercicio del derecho consagrado en el artículo 86 de la Constitución
+  Política de Colombia, interpongo ACCIÓN DE TUTELA contra
+  <strong>{{entidadAccionada}}</strong>.
+</p>
+
+<div class="section">
+  <h2>HECHOS</h2>
+  <ol>
+    {{#each hechos}}
+      <li>{{this}}</li>
+    {{/each}}
+  </ol>
+</div>
+
+<div class="section">
+  <h2>DERECHOS FUNDAMENTALES VULNERADOS</h2>
+  <p>{{derechoFundamental}}</p>
+</div>
+
+<div class="section">
+  <h2>ARGUMENTOS JURÍDICOS</h2>
+  <ul>
+    {{#each argumentosJuridicos}}
+      <li>{{this}}</li>
+    {{/each}}
+  </ul>
+</div>
+
+<div class="section">
+  <h2>JURISPRUDENCIA</h2>
+  <ul>
+    {{#each jurisprudencia}}
+      <li>{{this}}</li>
+    {{/each}}
+  </ul>
+</div>
+
+<div class="section">
+  <h2>PRETENSIONES</h2>
+  <ol>
+    {{#each pretensiones}}
+      <li>{{this}}</li>
+    {{/each}}
+  </ol>
+</div>
+
+<p style="margin-top: 40px;">
+  Atentamente,<br /><br />
+  ___________________________<br />
+  Accionante
+</p>
+
+</body>
+</html>
